@@ -1,2 +1,3 @@
-# veyvox-updates
-updates for veyvox by Veylora Studios
+# veyloravoice-updates
+Updates for Veylora Voice
+by Veylora Studios
